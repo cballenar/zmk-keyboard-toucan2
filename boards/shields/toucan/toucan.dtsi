@@ -133,13 +133,5 @@
         status = "disabled";
         device = <&trackpad_split>;
         input-processors = <&zip_xy_scaler 85 100>, <&zip_scroll_scaler 1 24>, <&is_touching_processor>, <&swipe_button_mapper>;
-        scroller {
-            layers = <1 2 8 9>;
-            input-processors = <
-                &zip_xy_to_scroll_mapper
-                &zip_scroll_scaler 1 40
-                &zip_scroll_transform INPUT_TRANSFORM_X_INVERT
-            >;
-        };
     };
 };
